@@ -1,0 +1,8 @@
+Data Cleaning & Visualization – Student Performance Dataset
+Rows: 1000
+Columns: 8
+Missing values before cleaning: 0
+Duplicate rows before cleaning: 0
+Math-reading correlation: 0.818
+Math-writing correlation: 0.803
+Reading-writing correlation: 0.955
